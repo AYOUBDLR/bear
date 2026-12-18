@@ -1,0 +1,6 @@
+{
+  "name": "Build-A-Bear $250 Holiday Reward",
+  "description": "Single-page gift card offer landing page for a $250 Build-A-Bear holiday reward with step-by-step instructions and FAQ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
